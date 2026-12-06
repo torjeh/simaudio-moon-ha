@@ -1,0 +1,62 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MOON by Simaudio (unofficial)",
+        "description": "Add a MOON device on your network.",
+        "data": {
+          "host": "IP address",
+          "name": "Name (optional)"
+        },
+        "data_description": {
+          "host": "The device's IP address, for example 192.168.1.50. Your router's list of connected devices shows it.",
+          "name": "What to call the device in Home Assistant. Leave empty to use the model name the device reports, such as \"MOON 491\"."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the device's address",
+        "data": {
+          "host": "IP address"
+        },
+        "data_description": {
+          "host": "The device's new IP address."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the device. Check the IP address, and that the device's diagnostics page (port 50003) opens in a browser."
+    },
+    "abort": {
+      "already_configured": "This device is already set up. Its address was updated, in case it had changed.",
+      "reconfigure_successful": "The address was updated.",
+      "unique_id_mismatch": "That address belongs to a different MOON device. Add it as a new device instead."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "power_state": {
+        "name": "Power state"
+      },
+      "input": {
+        "name": "Input"
+      },
+      "audio_detect": {
+        "name": "Audio detect"
+      },
+      "dc_protection": {
+        "name": "DC protection"
+      },
+      "power_mode": {
+        "name": "Power mode"
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "The device didn't accept the command: {error}"
+    },
+    "update_failed": {
+      "message": "Could not read the device: {error}"
+    }
+  }
+}

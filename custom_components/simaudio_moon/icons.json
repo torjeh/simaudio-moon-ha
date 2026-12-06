@@ -1,0 +1,11 @@
+{
+  "entity": {
+    "sensor": {
+      "power_state": { "default": "mdi:power" },
+      "input": { "default": "mdi:import" },
+      "audio_detect": { "default": "mdi:waveform" },
+      "dc_protection": { "default": "mdi:shield-check" },
+      "power_mode": { "default": "mdi:leaf" }
+    }
+  }
+}

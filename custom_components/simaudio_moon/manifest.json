@@ -1,0 +1,18 @@
+{
+  "domain": "simaudio_moon",
+  "name": "MOON by Simaudio (unofficial)",
+  "codeowners": [
+    "@torjeh"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http"
+  ],
+  "documentation": "https://github.com/torjeh/simaudio-moon-ha",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/torjeh/simaudio-moon-ha/issues",
+  "requirements": [],
+  "version": "0.5.0"
+}
